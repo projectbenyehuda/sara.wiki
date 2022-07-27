@@ -34,6 +34,7 @@ Topic - base class for research topics
   - title
   - summary
   (the sub-classes below would have custom fields, ideally mapped to Wikidata:)
+
   Person
     - birthdate
     - deathdate
