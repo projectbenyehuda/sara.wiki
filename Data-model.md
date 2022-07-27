@@ -1,6 +1,5 @@
 (very raw draft)
 
-TODO: model current research saved items
 
 BrowsePath - base class for guided-drilldown-browsing without specifying a search term
   - id
@@ -35,7 +34,7 @@ Topic - base class for research topics
   - summary
   (the sub-classes below would have custom fields, ideally mapped to Wikidata:)
 
-  Person
+   Person < Topic
     - birthdate
     - deathdate
     - birthdatestr
@@ -46,15 +45,15 @@ Topic - base class for research topics
     - birthplace_qid
     - deathplace_qid
 
-  Place
+  Place < Topic
     (TBD)
-  Event
+  Event < Topic
     (TBD)
-  Group
+  Group < Topic
     (TBD)
-  Concept
+  Concept < Topic
     (TBD)
-  TimeRange
+  TimeRange < Topic
     (TBD)
 
 Record - base class for additional found records for topic
@@ -85,3 +84,5 @@ Statistics - document stats for a single source for a single completed research
   - total_results
   - selected_results
   - selected_percentage
+
+TODO: model current-research saved items
